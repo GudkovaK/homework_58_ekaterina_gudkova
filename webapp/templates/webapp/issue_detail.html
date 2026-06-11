@@ -1,0 +1,14 @@
+{% extends 'webapp/base.html' %}
+{% block content %}
+<h4 class="mb-3">{{ issue.summary }}</h4>
+<table class="table table-bordered" style="max-width: 600px;">
+    <tr><th>Статус</th><td>{{ issue.status }}</td></tr>
+    <tr><th>Тип</th><td>{{ issue.type }}</td></tr>
+    <tr><th>Описание</th><td>{{ issue.description|default:"—" }}</td></tr>
+    <tr><th>Создано</th><td>{{ issue.created_at|date:"d.m.Y H:i" }}</td></tr>
+    <tr><th>Обновлено</th><td>{{ issue.updated_at|date:"d.m.Y H:i" }}</td></tr>
+</table>
+<a href="{% url 'issue_edit' issue.pk %}" class="btn btn-warning">Редактировать</a>
+<a href="{% url 'issue_delete' issue.pk %}" class="btn btn-danger">Удалить</a>
+<a href="{% url 'issue_list' %}" class="btn btn-secondary">Назад</a>
+{% endblock %}

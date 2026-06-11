@@ -1,0 +1,9 @@
+{% extends 'webapp/base.html' %}
+{% block content %}
+<h4 class="mb-3">Добавить задачу</h4>
+<form method="post" style="max-width: 500px;">
+    {% include 'webapp/issue_form.html' %}
+    <button type="submit" class="btn btn-primary">Сохранить</button>
+    <a href="{% url 'issue_list' %}" class="btn btn-secondary">Отмена</a>
+</form>
+{% endblock %}
