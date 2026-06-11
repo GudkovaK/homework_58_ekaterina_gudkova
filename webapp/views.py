@@ -9,7 +9,7 @@ class IssueListView(TemplateView):
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['issues'] = issue.objects.all().order_by('-created_at')
+        context['issues'] = Issue.objects.all().order_by('-created_at')
         return context
 
 class IssueDetailView(TemplateView):
