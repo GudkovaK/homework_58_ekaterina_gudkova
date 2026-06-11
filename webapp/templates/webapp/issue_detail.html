@@ -3,7 +3,7 @@
 <h4 class="mb-3">{{ issue.summary }}</h4>
 <table class="table table-bordered" style="max-width: 600px;">
     <tr><th>Статус</th><td>{{ issue.status }}</td></tr>
-    <tr><th>Тип</th><td>{{ issue.type }}</td></tr>
+    <tr><th>Тип</th><td>{% for t in issue.type.all %}{{ t }}{% if not forloop.last %}, {% endif %}{% endfor %}</td></tr>
     <tr><th>Описание</th><td>{{ issue.description|default:"—" }}</td></tr>
     <tr><th>Создано</th><td>{{ issue.created_at|date:"d.m.Y H:i" }}</td></tr>
     <tr><th>Обновлено</th><td>{{ issue.updated_at|date:"d.m.Y H:i" }}</td></tr>

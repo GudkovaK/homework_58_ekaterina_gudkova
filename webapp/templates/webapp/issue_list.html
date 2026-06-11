@@ -7,7 +7,7 @@
         <h5 class="card-title">
             <a href="{% url 'issue_detail' issue.pk %}">{{ issue.summary }}</a>
         </h5>
-        <p class="text-muted mb-1">Статус: {{ issue.status }} | Тип: {{ issue.type }}</p>
+        <p class="text-muted mb-1">Статус: {{ issue.status }} | Тип: {% for t in issue.type.all %}{{ t }}{% if not forloop.last %}, {% endif %}{% endfor %}</p>
         <small class="text-muted">Создано: {{ issue.created_at|date:"d.m.Y H:i" }}</small>
     </div>
 </div>

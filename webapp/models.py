@@ -26,9 +26,8 @@ class Issue(models.Model):
         on_delete=models.PROTECT,
         verbose_name='Статус'
     )
-    type = models.ForeignKey(
+    type = models.ManyToManyField(
         Type,
-        on_delete=models.PROTECT,
         verbose_name='Тип'
     )
     created_at = models.DateTimeField(

@@ -6,7 +6,7 @@ class IssueForm(forms.ModelForm):
         queryset=Status.objects.all(),
         label='Статус'
     )
-    type = forms.ModelChoiceField(
+    type = forms.ModelMultipleChoiceField(
         queryset=Type.objects.all(),
         label='Тип'
     )
