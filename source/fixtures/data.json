@@ -1,0 +1,134 @@
+[
+{
+  "model": "webapp.status",
+  "pk": 1,
+  "fields": {
+    "name": "New"
+  }
+},
+{
+  "model": "webapp.status",
+  "pk": 2,
+  "fields": {
+    "name": "In Progress"
+  }
+},
+{
+  "model": "webapp.status",
+  "pk": 3,
+  "fields": {
+    "name": "Done"
+  }
+},
+{
+  "model": "webapp.type",
+  "pk": 1,
+  "fields": {
+    "name": "Task"
+  }
+},
+{
+  "model": "webapp.type",
+  "pk": 2,
+  "fields": {
+    "name": "Bug"
+  }
+},
+{
+  "model": "webapp.type",
+  "pk": 3,
+  "fields": {
+    "name": "Enhancement"
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 1,
+  "fields": {
+    "summary": "Помыть посуду",
+    "description": "",
+    "status": 1,
+    "type": 1,
+    "created_at": "2026-06-11T10:28:44.618Z",
+    "updated_at": "2026-06-11T10:28:44.618Z"
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 2,
+  "fields": {
+    "summary": "сделать домашнее задание",
+    "description": "",
+    "status": 2,
+    "type": 1,
+    "created_at": "2026-06-11T10:29:00.211Z",
+    "updated_at": "2026-06-11T10:29:00.211Z"
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 3,
+  "fields": {
+    "summary": "купить продукты",
+    "description": "Бананы, молоко",
+    "status": 3,
+    "type": 1,
+    "created_at": "2026-06-11T10:29:38.459Z",
+    "updated_at": "2026-06-11T10:31:38.273Z"
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 4,
+  "fields": {
+    "summary": "починить велосипед",
+    "description": "",
+    "status": 1,
+    "type": 2,
+    "created_at": "2026-06-11T10:30:00.722Z",
+    "updated_at": "2026-06-11T10:30:00.722Z"
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 5,
+  "fields": {
+    "summary": "добавить будильник",
+    "description": "",
+    "status": 1,
+    "type": 3,
+    "created_at": "2026-06-11T10:31:10.173Z",
+    "updated_at": "2026-06-11T10:31:10.173Z"
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 6,
+  "fields": {
+    "summary": "убраться в комнате",
+    "description": "",
+    "status": 3,
+    "type": 1,
+    "created_at": "2026-06-11T10:31:30.009Z",
+    "updated_at": "2026-06-11T10:31:30.009Z"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$840xWV4qeRxAyvnj4BOykB$YxESAaLf6ufLgz+Ss7dV0C5j6CNuYaKmOtf+NNC1ln0=",
+    "last_login": "2026-06-11T10:18:35.354Z",
+    "is_superuser": true,
+    "username": "kate",
+    "first_name": "",
+    "last_name": "",
+    "email": "ka@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-06-11T10:18:01.496Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]
