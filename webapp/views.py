@@ -34,7 +34,7 @@ class IssueCreateView(FormView):
 
 class IssueUpdateView(FormView):
     template_name = 'webapp/issue_edit.html'
-    from_class = Issue
+    form_class = IssueForm
 
     def dispatch(self, request, *args, **kwargs):
         self.issue = get_object_or_404(Issue, pk=kwargs['pk'])
@@ -50,9 +50,9 @@ class IssueUpdateView(FormView):
         kwargs['instance'] = self.issue
         return kwargs
 
-    def form_valid(self,form):
+    def form_valid(self, form):
         self.issue = form.save()
-        return super().from_class(form)
+        return super().form_valid(form)
 
     def get_success_url(self):
         return reverse('issue_detail', kwargs={'pk': self.issue.pk})

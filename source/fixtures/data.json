@@ -85,7 +85,7 @@
     "description": "",
     "status": 3,
     "created_at": "2026-06-11T10:31:10.173Z",
-    "updated_at": "2026-06-11T12:22:00.597Z",
+    "updated_at": "2026-06-15T09:17:21.590Z",
     "type": [
       2,
       3
@@ -108,14 +108,170 @@
 },
 {
   "model": "webapp.issue",
-  "pk": 7,
+  "pk": 8,
   "fields": {
-    "summary": "оплатить курсы",
+    "summary": "купить продукты",
+    "description": "",
+    "status": 1,
+    "created_at": "2026-06-15T09:09:56.704Z",
+    "updated_at": "2026-06-15T09:09:56.704Z",
+    "type": [
+      2
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 9,
+  "fields": {
+    "summary": "Прочитать книгу",
     "description": "",
     "status": 2,
-    "created_at": "2026-06-11T12:11:19.219Z",
-    "updated_at": "2026-06-11T12:11:19.219Z",
-    "type": []
+    "created_at": "2026-06-15T09:14:27.409Z",
+    "updated_at": "2026-06-15T09:14:27.409Z",
+    "type": [
+      1
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 10,
+  "fields": {
+    "summary": "Постирать одежду",
+    "description": "",
+    "status": 3,
+    "created_at": "2026-06-15T09:14:39.874Z",
+    "updated_at": "2026-06-15T09:14:39.874Z",
+    "type": [
+      1
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 11,
+  "fields": {
+    "summary": "Выучить новые слова",
+    "description": "",
+    "status": 1,
+    "created_at": "2026-06-15T09:14:50.939Z",
+    "updated_at": "2026-06-15T09:14:50.939Z",
+    "type": [
+      3
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 12,
+  "fields": {
+    "summary": "Написать список дел",
+    "description": "",
+    "status": 2,
+    "created_at": "2026-06-15T09:15:02.973Z",
+    "updated_at": "2026-06-15T09:15:02.973Z",
+    "type": [
+      2
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 13,
+  "fields": {
+    "summary": "Зарядить телефон",
+    "description": "",
+    "status": 3,
+    "created_at": "2026-06-15T09:15:25.356Z",
+    "updated_at": "2026-06-15T09:15:25.356Z",
+    "type": [
+      1
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 14,
+  "fields": {
+    "summary": "Приготовить ужин",
+    "description": "",
+    "status": 2,
+    "created_at": "2026-06-15T09:15:42.373Z",
+    "updated_at": "2026-06-15T09:15:42.373Z",
+    "type": [
+      1
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 15,
+  "fields": {
+    "summary": "Погулять с собакой",
+    "description": "",
+    "status": 1,
+    "created_at": "2026-06-15T09:15:56.305Z",
+    "updated_at": "2026-06-15T09:15:56.305Z",
+    "type": [
+      3
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 16,
+  "fields": {
+    "summary": "Полить цветы",
+    "description": "",
+    "status": 3,
+    "created_at": "2026-06-15T09:16:10.618Z",
+    "updated_at": "2026-06-15T09:16:10.618Z",
+    "type": [
+      2
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 17,
+  "fields": {
+    "summary": "Починить наушники",
+    "description": "",
+    "status": 1,
+    "created_at": "2026-06-15T09:16:27.272Z",
+    "updated_at": "2026-06-15T09:16:27.272Z",
+    "type": [
+      2
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 18,
+  "fields": {
+    "summary": "Записаться к врачу",
+    "description": "",
+    "status": 1,
+    "created_at": "2026-06-15T09:16:39.456Z",
+    "updated_at": "2026-06-15T09:16:39.456Z",
+    "type": [
+      1
+    ]
+  }
+},
+{
+  "model": "webapp.issue",
+  "pk": 19,
+  "fields": {
+    "summary": "Позвонить маме",
+    "description": "",
+    "status": 3,
+    "created_at": "2026-06-15T09:16:53.657Z",
+    "updated_at": "2026-06-15T09:16:53.657Z",
+    "type": [
+      1
+    ]
   }
 },
 {
