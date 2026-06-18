@@ -4,7 +4,7 @@
 <p>Вы уверены что хотите удалить <strong>{{ project.name }}</strong>?</p>
 <form method="post">
     {% csrf_token %}
-  <button type="submit" class="btn btn-danger">Удалить</button>
-  <a href="{% url 'project_detail' project.pk %}" class="btn btn-secondary">Отмена</a>
+    <button type="submit" class="btn btn-danger">Удалить</button>
+    <a href="{% url 'project_detail' project.pk %}" class="btn btn-secondary">Отмена</a>
 </form>
 {% endblock %}

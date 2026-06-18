@@ -1,5 +1,5 @@
 from django.urls import path
-from webapp.views import IssueListView, IssueDetailView, IssueCreateView, IssueUpdateView, IssueDeleteView
+from webapp.views import IssueDetailView, IssueUpdateView, IssueDeleteView
 from webapp.views_project import ProjectListView, ProjectDetailView, ProjectCreateView, ProjectUpdateView, ProjectDeleteView, IssueCreateInProjectView
 
 urlpatterns = [
