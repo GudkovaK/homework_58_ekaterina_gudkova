@@ -1,0 +1,25 @@
+{% extends 'webapp/base.html' %}
+{% block content %}
+<h4>{{ project.name }}</h4>
+<p>{{ project.description }}</p>
+<p>Дата начала: {{ project.start_date }}</p>
+<p>Дата окончания: {{ project.end_date|default:"не указано" }}</p>
+<a href="{% url 'project_edit' project.pk %}" class="btn btn-warning btn-sm">Редактировать</a>
+<a href="{% url 'project_delete' project.pk %}" class="btn btn-danger btn-sm">Удалить</a>
+<a href="{% url 'issue_create_in_project' project.pk %}" class="btn btn-primary btn-sm">Добавить задачу</a>
+
+<h5 class="mt-4">Задачи проекта</h5>
+{% for issue in issues %}
+<div class="card mb-2">
+    <div class="card-body">
+        <a href="{% url 'issue_detail' issue.pk %}">{{ issue.summary }}</a>
+        <span class="text-muted ms-2">{{ issue.status }}</span>
+        <div class="mt-1">
+            <a href="{% url 'issue_edit' issue.pk %}" class="btn btn-warning btn-sm">Редактировать</a>
+            <a href="{% url 'issue_delete' issue.pk %}" class="btn btn-danger btn-sm">Удалить</a>
+        </div>
+    </div>
+</div>
+{% empty %}
+<p>Задач пока нет.</p>
+{% endfor %}
