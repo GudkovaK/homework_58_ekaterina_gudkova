@@ -1,5 +1,31 @@
 from django.db import models
 
+class Project(models.Model):
+    name = models.CharField(
+        max_length=100,
+        verbose_name='Название'
+    )
+    description = models.TextField(
+        null=True,
+        blank=True,
+        verbose_name='Описание'
+    )
+    start_date = models.DateField(
+        verbose_name='Дата начала'
+    )
+    end_date = models.DateField(
+        null=True,
+        blank=True,
+        verbose_name='Дата конца'
+    )
+
+    class Meta:
+        verbose_name = 'Проект'
+        verbose_name_plural = 'Проекты'
+
+    def __str__(self):
+        return self.name
+
 class Status(models.Model):
     name = models.CharField(max_length=100, verbose_name='Название')
     def __str__(self):
@@ -29,6 +55,13 @@ class Issue(models.Model):
     type = models.ManyToManyField(
         Type,
         verbose_name='Тип'
+    )
+    project = models.ForeignKey(
+        Project,
+        on_delete=models.CASCADE,
+        verbose_name='Проект',
+        null=True,
+        blank=True
     )
     created_at = models.DateTimeField(
         auto_now_add=True,

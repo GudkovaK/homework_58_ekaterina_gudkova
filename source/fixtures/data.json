@@ -1,5 +1,15 @@
 [
 {
+  "model": "webapp.project",
+  "pk": 2,
+  "fields": {
+    "name": "Доделать домашние дела",
+    "description": "",
+    "start_date": "2026-06-18",
+    "end_date": "2026-06-30"
+  }
+},
+{
   "model": "webapp.status",
   "pk": 1,
   "fields": {
@@ -48,9 +58,12 @@
     "summary": "Помыть посуду",
     "description": "",
     "status": 1,
+    "project": 2,
     "created_at": "2026-06-11T10:28:44.618Z",
-    "updated_at": "2026-06-11T10:28:44.618Z",
-    "type": []
+    "updated_at": "2026-06-18T10:12:51.340Z",
+    "type": [
+      3
+    ]
   }
 },
 {
@@ -60,6 +73,7 @@
     "summary": "сделать домашнее задание",
     "description": "",
     "status": 2,
+    "project": null,
     "created_at": "2026-06-11T10:29:00.211Z",
     "updated_at": "2026-06-11T10:29:00.211Z",
     "type": []
@@ -72,6 +86,7 @@
     "summary": "починить велосипед",
     "description": "",
     "status": 1,
+    "project": null,
     "created_at": "2026-06-11T10:30:00.722Z",
     "updated_at": "2026-06-11T10:30:00.722Z",
     "type": []
@@ -84,6 +99,7 @@
     "summary": "добавить будильник",
     "description": "",
     "status": 3,
+    "project": null,
     "created_at": "2026-06-11T10:31:10.173Z",
     "updated_at": "2026-06-15T09:17:21.590Z",
     "type": [
@@ -99,8 +115,9 @@
     "summary": "убраться в комнате",
     "description": "",
     "status": 3,
+    "project": 2,
     "created_at": "2026-06-11T10:31:30.009Z",
-    "updated_at": "2026-06-11T12:20:53.498Z",
+    "updated_at": "2026-06-18T10:12:35.856Z",
     "type": [
       2
     ]
@@ -113,8 +130,9 @@
     "summary": "купить продукты",
     "description": "",
     "status": 1,
+    "project": 2,
     "created_at": "2026-06-15T09:09:56.704Z",
-    "updated_at": "2026-06-15T09:09:56.704Z",
+    "updated_at": "2026-06-18T10:12:31.723Z",
     "type": [
       2
     ]
@@ -127,6 +145,7 @@
     "summary": "Прочитать книгу",
     "description": "",
     "status": 2,
+    "project": null,
     "created_at": "2026-06-15T09:14:27.409Z",
     "updated_at": "2026-06-15T09:14:27.409Z",
     "type": [
@@ -141,8 +160,9 @@
     "summary": "Постирать одежду",
     "description": "",
     "status": 3,
+    "project": 2,
     "created_at": "2026-06-15T09:14:39.874Z",
-    "updated_at": "2026-06-15T09:14:39.874Z",
+    "updated_at": "2026-06-18T10:12:23.623Z",
     "type": [
       1
     ]
@@ -155,6 +175,7 @@
     "summary": "Выучить новые слова",
     "description": "",
     "status": 1,
+    "project": null,
     "created_at": "2026-06-15T09:14:50.939Z",
     "updated_at": "2026-06-15T09:14:50.939Z",
     "type": [
@@ -169,6 +190,7 @@
     "summary": "Написать список дел",
     "description": "",
     "status": 2,
+    "project": null,
     "created_at": "2026-06-15T09:15:02.973Z",
     "updated_at": "2026-06-15T09:15:02.973Z",
     "type": [
@@ -183,6 +205,7 @@
     "summary": "Зарядить телефон",
     "description": "",
     "status": 3,
+    "project": null,
     "created_at": "2026-06-15T09:15:25.356Z",
     "updated_at": "2026-06-15T09:15:25.356Z",
     "type": [
@@ -197,8 +220,9 @@
     "summary": "Приготовить ужин",
     "description": "",
     "status": 2,
+    "project": 2,
     "created_at": "2026-06-15T09:15:42.373Z",
-    "updated_at": "2026-06-15T09:15:42.373Z",
+    "updated_at": "2026-06-18T10:12:15.606Z",
     "type": [
       1
     ]
@@ -211,6 +235,7 @@
     "summary": "Погулять с собакой",
     "description": "",
     "status": 1,
+    "project": null,
     "created_at": "2026-06-15T09:15:56.305Z",
     "updated_at": "2026-06-15T09:15:56.305Z",
     "type": [
@@ -225,8 +250,9 @@
     "summary": "Полить цветы",
     "description": "",
     "status": 3,
+    "project": 2,
     "created_at": "2026-06-15T09:16:10.618Z",
-    "updated_at": "2026-06-15T09:16:10.618Z",
+    "updated_at": "2026-06-18T10:12:06.522Z",
     "type": [
       2
     ]
@@ -239,6 +265,7 @@
     "summary": "Починить наушники",
     "description": "",
     "status": 1,
+    "project": null,
     "created_at": "2026-06-15T09:16:27.272Z",
     "updated_at": "2026-06-15T09:16:27.272Z",
     "type": [
@@ -253,6 +280,7 @@
     "summary": "Записаться к врачу",
     "description": "",
     "status": 1,
+    "project": null,
     "created_at": "2026-06-15T09:16:39.456Z",
     "updated_at": "2026-06-15T09:16:39.456Z",
     "type": [
@@ -267,6 +295,7 @@
     "summary": "Позвонить маме",
     "description": "",
     "status": 3,
+    "project": null,
     "created_at": "2026-06-15T09:16:53.657Z",
     "updated_at": "2026-06-15T09:16:53.657Z",
     "type": [
