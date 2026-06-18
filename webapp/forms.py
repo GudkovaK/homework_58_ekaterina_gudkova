@@ -1,6 +1,6 @@
 from django import forms
 from django.core.exceptions import ValidationError
-from webapp.models import Status, Type, Issue
+from webapp.models import Status, Type, Issue, Project
 
 def validate_summary_length(value):
     if len(value) < 5:
@@ -26,3 +26,12 @@ class IssueForm(forms.ModelForm):
     class Meta:
         model = Issue
         fields = ['summary', 'description','status', 'type']
+
+class ProjectForm(forms.ModelForm):
+    class Meta:
+        model = Project
+        fields = ['name', 'description', 'start_date', 'end_date']
+        widgets = {
+            'start_date': forms.DateInput(attrs={'type': 'date'}),
+            'end_date': forms.DateInput(attrs={'type': 'date'}),
+        }
