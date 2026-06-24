@@ -2,13 +2,14 @@ from django.views.generic import DetailView, UpdateView, DeleteView
 from webapp.models import Issue
 from webapp.forms import IssueForm
 from django.urls import reverse_lazy, reverse
+from django.contrib.auth.mixins import LoginRequiredMixin
 
 class IssueDetailView(DetailView):
     model = Issue
     template_name = 'webapp/issue_detail.html'
     context_object_name = 'issue'
 
-class IssueUpdateView(UpdateView):
+class IssueUpdateView(LoginRequiredMixin,UpdateView):
     model = Issue
     form_class = IssueForm
     template_name = 'webapp/issue_edit.html'
@@ -16,7 +17,7 @@ class IssueUpdateView(UpdateView):
     def get_success_url(self):
         return reverse('issue_detail', kwargs={'pk': self.object.pk})
 
-class IssueDeleteView(DeleteView):
+class IssueDeleteView(LoginRequiredMixin,DeleteView):
     model = Issue
     template_name = 'webapp/issue_delete.html'
     

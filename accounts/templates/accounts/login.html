@@ -1,0 +1,9 @@
+{% extends 'webapp/base.html' %}
+{% block content %}
+<h4 class="mb-3">Вход</h4>
+<form method="post" style="max-width: 400px;">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Войти</button>
+</form>
+{% endblock %}

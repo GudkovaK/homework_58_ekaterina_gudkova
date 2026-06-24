@@ -39,14 +39,14 @@ class ProjectDetailView(DetailView):
         return context
 
 
-class ProjectCreateView(CreateView):
+class ProjectCreateView(LoginRequiredMixin, CreateView):
     model = Project
     form_class = ProjectForm
     template_name = 'projects/project_create.html'
     success_url = reverse_lazy('project_list')
 
 
-class ProjectUpdateView(UpdateView):
+class ProjectUpdateView(LoginRequiredMixin, UpdateView):
     model = Project
     form_class = ProjectForm
     template_name = 'projects/project_edit.html'
@@ -55,13 +55,13 @@ class ProjectUpdateView(UpdateView):
         return reverse('project_detail', kwargs={'pk': self.object.pk})
 
 
-class ProjectDeleteView(DeleteView):
+class ProjectDeleteView(LoginRequiredMixin, DeleteView):
     model = Project
     template_name = 'projects/project_delete.html'
     success_url = reverse_lazy('project_list')
 
 
-class IssueCreateInProjectView(CreateView):
+class IssueCreateInProjectView(LoginRequiredMixin, CreateView):
     model = Issue
     form_class = IssueForm
     template_name = 'projects/issue_create.html'
