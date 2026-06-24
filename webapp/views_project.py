@@ -3,6 +3,7 @@ from django.urls import reverse_lazy, reverse
 from django.views.generic import ListView, DetailView, CreateView, UpdateView, DeleteView
 from webapp.models import Project, Issue
 from webapp.forms import ProjectForm, IssueForm
+from django.contrib.auth.mixins import LoginRequiredMixin
 
 
 class ProjectListView(ListView):
